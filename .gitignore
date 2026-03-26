@@ -1,0 +1,7 @@
+XTTS finetuning/*.zipnXTTS finetuning/*.zip
+desktop.ini
+XTTS finetuning/*.zip
+desktop.ini
+Models_finetuning/mistral_finetuning.ipynb
+Models_finetuning/Deepseekfinetuning.ipynb
+Models_finetuning/Final_llama_finetuning2.ipynb
